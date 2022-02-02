@@ -1,0 +1,52 @@
+Welcome to the whipping_star wiki! This page contains instructions for compiling on the Tufts Cluster
+
+Note: access to the Tufts HPC is required. Email Taritree.wongjiradlab@tufts.edu for an account.
+
+These instructions provide an interactive local environment on the tufts cluster.
+TODO: write a wiki showing how to run jobs on the cluster.
+
+1. login to the tufts cluster. Requires being on the Tufts wifi or vpn
+
+```
+ssh <username>@login.pax.tufts.edu
+cd <workdir>
+```
+
+2. Get this branch of the repository.
+
+```
+git clone https://github.com/kmason03/whipping_star.git
+cd whipping_star
+git checkout kmason_3plus1
+```
+
+3. Start an interactive job on the cluster (the login node does not have enough resources)
+```
+srun --pty -p wongjiradlab --mem-per-cpu=4000 --cpus-per-task=2 --time 8:00:00 bash
+```
+
+4. Load singularity and cvmfs.
+```
+module load singularity/3.5.3
+cvmfs_config probe fermilab.opensciencegrid.org uboone.opensciencegrid.org
+```
+
+5. Start the singularity container
+```
+singularity shell -B /cluster:/cluster,/cvmfs:/cvmfs /cluster/tufts/wongjiradlab/larbys/larbys-containers/ubdl_depsonly_py3.6.11_u16.04_cu11_pytorch1.7.1.simg
+bash
+```
+
+6. Setup ROOT
+```
+source /usr/local/root/root-6.22.06/bin/thisroot.sh
+```
+
+7. Compile in the same way as standard whipping star.
+```
+cd build
+cmake ..
+make
+```
+
+
