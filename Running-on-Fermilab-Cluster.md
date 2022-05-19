@@ -1,7 +1,3 @@
-Welcome to the whipping_star wiki! This page contains instructions for compiling on the Tufts Cluster
-
-Note: access to the Tufts HPC is required. Email Taritree.wongjiradlab@tufts.edu for an account.
-
 These instructions provide an interactive local environment on the fermilab grid.
 
 For instructions on using the code and what is included see [Osc Wiki](https://github.com/kmason03/NueAppearenceStudy/wiki).
