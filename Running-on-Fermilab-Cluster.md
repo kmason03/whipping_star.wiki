@@ -22,14 +22,20 @@ git checkout kmason_3plus1
 screen -S <screenname>
 ```
 
-4. Setup 
+4a. Option 1: Setup for systematics 
 ```
 source setup.sh
-```
-
-5. Compile whipping star.
-```
 cd build
 cmake ..
+make
+```
+
+4b. Option 2: Setup to form root inputs - NOTE: THIS IS NOT THE SAME AS NORMAL WHIPPING STAR
+
+```
+
+source /grid/fermiapp/products/uboone/setup_uboone.sh
+setup uboonecode v08_00_00_40 -q e17:prof
+cd Form/src
 make
 ```
