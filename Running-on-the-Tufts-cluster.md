@@ -2,8 +2,9 @@ Welcome to the whipping_star wiki! This page contains instructions for compiling
 
 Note: access to the Tufts HPC is required. Email Taritree.wongjiradlab@tufts.edu for an account.
 
-These instructions provide an interactive local environment on the tufts cluster.
-TODO: write a wiki showing how to run jobs on the cluster.
+These instructions provide an interactive local environment on the tufts cluster. 
+
+For instructions on using the code and what is included see [Osc Wiki](https://github.com/kmason03/NueAppearenceStudy/wiki)
 
 1. login to the tufts cluster. Requires being on the Tufts wifi or vpn
 
