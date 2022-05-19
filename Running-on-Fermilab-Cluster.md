@@ -36,6 +36,6 @@ make
 
 source /grid/fermiapp/products/uboone/setup_uboone.sh
 setup uboonecode v08_00_00_40 -q e17:prof
-cd Form/src
+cd FormInputs/src
 make
 ```
