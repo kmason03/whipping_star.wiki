@@ -17,6 +17,8 @@ cd whipping_star
 git checkout kmason_3plus1
 ```
 
+NOTE: there are two CMakeLists.txt versions because of different dependencies. For fermilab: `scp CMakeLists_fermi.txt CMakeLists.txt`
+
 3. Start an screen so that scripts don't time out (~30 minutes for some)
 ```
 screen -S <screenname>
