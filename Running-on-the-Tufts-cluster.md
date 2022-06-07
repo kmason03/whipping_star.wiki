@@ -34,7 +34,7 @@ module load singularity/3.5.3
 cvmfs_config probe fermilab.opensciencegrid.org uboone.opensciencegrid.org
 ```
 
-5. Start the singularity container
+5. Start the singularity container. (backup file is saved in `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/`)
 ```
 singularity shell -B /cluster:/cluster,/cvmfs:/cvmfs /cluster/tufts/wongjiradlab/larbys/larbys-containers/ubdl_depsonly_py3.6.11_u16.04_cu11_pytorch1.7.1.simg
 bash
