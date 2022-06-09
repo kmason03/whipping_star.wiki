@@ -23,7 +23,7 @@ git checkout kmason_3plus1
 
 NOTE: there are two CMakeLists.txt versions because of different dependencies. For tufts: `scp CMakeLists_tufts.txt CMakeLists.txt`
 
-3. Start an interactive job on the cluster (the login node does not have enough resources)
+3. Start an interactive job on the cluster (the login node does not have enough resources) I would specify wongjiradlab partition. Batch has a few nodes that the container won't work on. There is a work around when we submit jobs to the cluster eventually, but this is simpler for just one interactive node.
 ```
 srun --pty -p wongjiradlab --mem-per-cpu=4000 --cpus-per-task=2 --time 8:00:00 bash
 ```
